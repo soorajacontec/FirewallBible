@@ -122,14 +122,6 @@ It regenerates `sw.js` (cache name `firewall-bible-v{VERSION}`) and writes to `d
 
 > Run the build before committing a new version so the committed `sw.js` cache name matches `VERSION`.
 
-## Deploy to GitHub Pages
-
-1. Push the repo to GitHub on the `main` branch.
-2. In **Settings → Pages**, set **Source** to **GitHub Actions**.
-3. Every push to `main` runs [`.github/workflows/pages.yml`](.github/workflows/pages.yml), which builds and publishes the site to `https://soorajacontec.github.io/FirewallBible/`.
-
-All paths are relative, so the app works from a sub-path.
-
 ## Project structure
 
 ```
