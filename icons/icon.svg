@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a5e50"/>
+      <stop offset="1" stop-color="#03241d"/>
+    </linearGradient>
+    <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8f59a"/>
+      <stop offset="1" stop-color="#9fe06a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- book -->
+  <path d="M120 150c40-18 84-18 126 6v226c-42-24-86-24-126-6z" fill="#e6f5c8" opacity=".95"/>
+  <path d="M392 150c-40-18-84-18-126 6v226c42-24 86-24 126-6z" fill="#cfe9b5" opacity=".95"/>
+  <!-- brick wall on the left page -->
+  <g fill="#0a5e50">
+    <rect x="140" y="190" width="40" height="18" rx="3"/><rect x="186" y="194" width="40" height="18" rx="3"/>
+    <rect x="160" y="216" width="40" height="18" rx="3"/><rect x="206" y="220" width="22" height="18" rx="3"/><rect x="140" y="216" width="14" height="18" rx="3"/>
+    <rect x="140" y="242" width="40" height="18" rx="3"/><rect x="186" y="246" width="40" height="18" rx="3"/>
+  </g>
+  <!-- packets on the right page: allowed and blocked -->
+  <rect x="286" y="196" width="72" height="20" rx="6" fill="#18804a"/>
+  <rect x="286" y="230" width="52" height="20" rx="6" fill="#18804a"/>
+  <rect x="286" y="264" width="64" height="20" rx="6" fill="#ff6f59"/>
+  <!-- shield -->
+  <path d="M256 300l58 22v40c0 40-26 68-58 80-32-12-58-40-58-80v-40z" fill="url(#sh)" stroke="#03241d" stroke-width="8"/>
+  <path d="M232 368l18 18 34-36" fill="none" stroke="#03241d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
